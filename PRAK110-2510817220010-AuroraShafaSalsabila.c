@@ -15,9 +15,9 @@ int main()
     printf("Tinggi = %d cm\n", ti); 
     printf("\n");
     printf("Jawab :\n"); 
-    printf("Sisi A = %d cm\n", sa); 
+    printf("Sisi A = %d cm\n", ti); 
     printf("Sisi B = %d cm\n", sb); 
-    printf("Sisi C = %d cm\n", ti);
+    printf("Sisi C = %d cm\n", al);
     printf("Keliling = %d cm\n", kel); 
     printf("Luas = %d cm\n", lu);
     return 0;
