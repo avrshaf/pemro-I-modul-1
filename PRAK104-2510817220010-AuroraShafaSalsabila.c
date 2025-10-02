@@ -1,11 +1,20 @@
 #include <stdio.h>
 
 int main(){
-int A = 400000; 
-int B = 350000;
-printf("Harga sepatu A adalah %d\n", A);
-printf("Harga sepatu B adalah %d\n", B);
-printf("Sepatu A mendapat diskon 13 persen sehingga harganya menjadi %d\n", A * 87/100);
-printf("Sepatu B mendapat diskon 21 persen sehingga harganya menjadi %d\n", B * 79/100);
-return 0;
-}
+    double A = 400000;
+    double d1 = 13;
+    double rA;
+
+    double B = 350000;
+    double d2 = 21;
+    double rB;
+
+    rA = A - (A * (d1/100));
+    rB = B - (B * (d2/100));
+    
+    printf("Harga sepatu A adalah %.0f\n", A);
+    printf("Harga sepatu B adalah %.0f\n", B);
+    printf("Sepatu A mendapat diskon %.0f%% sehingga harganya menjadi %.0f\n", d1, rA);
+    printf("Sepatu B mendapat diskon %.0f%% sehingga harganya menjadi %.0f\n", d2, rB);
+    return 0;
+    }

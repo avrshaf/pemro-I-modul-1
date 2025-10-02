@@ -12,7 +12,7 @@ int main()
     int lu = (al * ti) / 2;
     printf("Diketahui :\n");
     printf("Alas = %d cm\n", al);
-    printf("tinggi = %d cm\n", ti); 
+    printf("Tinggi = %d cm\n", ti); 
     printf("\n");
     printf("Jawab :\n"); 
     printf("Sisi A = %d cm\n", sa); 
