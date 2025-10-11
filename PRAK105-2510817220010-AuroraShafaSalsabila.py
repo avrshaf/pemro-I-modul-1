@@ -1,4 +1,7 @@
-a, b, x, y = 9, 5, 8, 8
+a = 9
+b = 5
+x = 8
+y = 8
 Total = (a % b) + (x % y) 
 print("Variabel a bernilai ",a) 
 print("Variabel b bernilai ",b) 

@@ -12,6 +12,6 @@ printf("Panjang sisi segitiga berturut- turut adalah %d, %d, dan %d\n",s1, s2, s
 printf("Keliling Tanah Pak Dengklek adalah %d\n", kt);
 printf("Harga tanah Per Meter adalah %d\n", ht);
 printf("Jawaban :\n");
-printf("Biaya yang diperlukan Pak Dengklek adalah : Rp%d", kt * ht);
+printf("Biaya yang diperlukan Pak Dengklek adalah : Rp %d", kt * ht);
 return 0;
 }
